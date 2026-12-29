@@ -49,7 +49,7 @@ Interactive Excel dashboards analyzing customer demographics, credit card transa
 
 Analyzed sales, revenue, profitability, product performance, customer trends and employee performance using SQL and Power BI.
 
-<br/>🔗 <a href="YOUR_SQL_POWERBI_REPOSITORY_LINK">🟢 VIEW REPO!</a>
+<br/>🔗 <a href=https://github.com/Sridharsann/Sales-Business-Performance-Analysis>🟢 VIEW REPO!</a>
 
 </td>
 </tr>
